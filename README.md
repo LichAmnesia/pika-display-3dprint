@@ -42,6 +42,12 @@
 
 </details>
 
+## 整套榫卯连接结构示意
+
+除左右两侧三段接头采用上方 V6 穿销长榫外，整套展示架其余连接部位均采用楔紧式榫卯（短蝴蝶榫 5 组：红环 2 组、黑横梁 2 组、白环 1 组；底座楔榫 2 枚）。楔芯压到稳固就停，不需要强行压到底。
+
+![展示架榫卯连接结构示意](images/Joint_Overview_Guide.png)
+
 ## 目录结构
 
 ```text
@@ -50,7 +56,8 @@ pika-display-3dprint/
 ├── images/
 │   ├── preview.png                  # 展示架成品渲染预览
 │   ├── V6_Joint_Guide.png           # V6 三段穿销榫试装图解
-│   └── V5_Cross_Pin_Guide.png       # 穿销结构横梁剖面参考图
+│   ├── V5_Cross_Pin_Guide.png       # 穿销结构横梁剖面参考图
+│   └── Joint_Overview_Guide.png     # 整套榫卯连接结构示意
 └── V6/
     ├── 01_P1S_V6_Joint_Test.3mf
     ├── 02_P1S_V6_Beam_Arc_Plates.3mf
